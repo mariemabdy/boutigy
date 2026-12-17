@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Boutigy | Beauty shop</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+    <strong>Boutigy</strong>
+    <nav>
+        <a href="#palette">Eyes</a>
+        <a href="#lipstick">Lips</a>
+        <a href="#polish">Nails</a>
+        <a href="#cart">My cart</a>
+    </nav>
+</header>
+<main>
+    <h1>Everyday beauty</h1>
+    <form>
+        <section aria-label="Shop products">
+            <article id="palette">
+                <img src="https://cdn.dummyjson.com/product-images/beauty/eyeshadow-palette-with-mirror/1.webp" alt="Eyeshadow Palette with Mirror">
+                <h2>Eyeshadow Palette with Mirror</h2>
+                <p>$19.99</p>
+                <label><input type="checkbox" id="buy-palette" aria-label="Add Eyeshadow Palette with Mirror to cart"> Add to cart</label>
+            </article>
+            <article id="lipstick">
+                <img src="https://cdn.dummyjson.com/product-images/beauty/red-lipstick/1.webp" alt="Red Lipstick">
+                <h2>Red Lipstick</h2>
+                <p>$12.99</p>
+                <label><input type="checkbox" id="buy-lipstick" aria-label="Add Red Lipstick to cart"> Add to cart</label>
+            </article>
+            <article id="polish">
+                <img src="https://cdn.dummyjson.com/product-images/beauty/red-nail-polish/1.webp" alt="Red Nail Polish">
+                <h2>Red Nail Polish</h2>
+                <p>$8.99</p>
+                <label><input type="checkbox" id="buy-polish" aria-label="Add Red Nail Polish to cart"> Add to cart</label>
+            </article>
+        </section>
+
+        <section id="cart" aria-live="polite">
+            <h2>My cart</h2>
+            <p>Uncheck an item to remove it.</p>
+            <p class="row palette">Eyeshadow Palette with Mirror · $19.99</p>
+            <p class="row lipstick">Red Lipstick · $12.99</p>
+            <p class="row polish">Red Nail Polish · $8.99</p>
+            <!-- One total for each possible selection -->
+            <strong class="total" id="sum0">Total $0.00</strong>
+            <strong class="total" id="sum1">Total $19.99</strong>
+            <strong class="total" id="sum2">Total $12.99</strong>
+            <strong class="total" id="sum3">Total $32.98</strong>
+            <strong class="total" id="sum4">Total $8.99</strong>
+            <strong class="total" id="sum5">Total $28.98</strong>
+            <strong class="total" id="sum6">Total $21.98</strong>
+            <strong class="total" id="sum7">Total $41.97</strong>
+            <button type="reset">Clear cart</button>
+            <a href="#palette">Back to products</a>
+        </section>
+    </form>
+</main>
+<footer>Practice shop · Prices in USD · Products from <a href="https://dummyjson.com/docs/products">DummyJSON</a></footer>
+</body>
+</html>
