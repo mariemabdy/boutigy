@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Boutigy | Maquillage à Nouakchott</title>
+    <title>Boutigy | Centre commercial à Nouakchott</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body id="accueil">
@@ -11,77 +11,198 @@
     <strong>Boutigy</strong>
     <nav aria-label="Navigation principale">
         <a href="#accueil">Accueil</a>
-        <a href="#collection">Collection</a>
+        <a href="#collection">Rayons</a>
         <a href="#conseils">Conseils</a>
+        <a href="#apropos">À propos</a>
         <a class="bouton" href="#panier">Mon panier</a>
     </nav>
 </header>
-
 <main>
     <section class="intro">
-        <small>NOUAKCHOTT · COLLECTION BEAUTÉ</small>
-        <h1>Une touche de rouge</h1>
-        <p>Sur les lèvres, sur les ongles ou les deux ? Composez votre duo.</p>
-        <a href="#lipstick">Découvrir le rouge à lèvres →</a>
+        <small>NOUAKCHOTT · 5 RAYONS</small>
+        <h1>Les trouvailles de Boutigy</h1>
+        <p>Un parfum à offrir, une chaise pour le bureau ou des fraises pour le goûter ?</p>
+        <a href="#collection">Parcourir les 15 articles ↓</a>
     </section>
-
     <form>
         <div class="catalogue">
             <aside>
-                <h2>Catégories</h2>
+                <h2>Nos rayons</h2>
                 <ul>
-                    <li><a href="#palette">Yeux</a></li>
-                    <li><a href="#lipstick">Lèvres</a></li>
-                    <li><a href="#polish">Ongles</a></li>
+                    <li><a href="#beaute">Beauté</a></li>
+                    <li><a href="#parfums">Parfums</a></li>
+                    <li><a href="#maison">Maison</a></li>
+                    <li><a href="#telephones">Téléphones</a></li>
+                    <li><a href="#fruits">Fruits frais</a></li>
                 </ul>
                 <h3>Le duo rouge</h3>
                 <p>Rouge à lèvres et vernis assorti</p>
                 <strong>700 MRU</strong>
+                <p><a href="#conseils">Comparer les idées beauté</a></p>
             </aside>
 
-            <section id="collection">
-                <h2>Notre sélection</h2>
-                <div class="produits">
-                    <article id="palette">
-                        <img src="https://cdn.dummyjson.com/product-images/beauty/eyeshadow-palette-with-mirror/1.webp" alt="Palette avec miroir">
-                        <h3>Palette avec miroir</h3>
-                        <p>Des fards à combiner pour un regard doux ou intense.</p>
-                        <strong>750 MRU</strong>
-                        <label><input type="checkbox" id="buy-palette" aria-label="Ajouter au panier — Palette avec miroir"> Ajouter au panier</label>
-                    </article>
-                    <article id="lipstick">
-                        <img src="https://cdn.dummyjson.com/product-images/beauty/red-lipstick/1.webp" alt="Rouge à lèvres">
-                        <h3>Rouge à lèvres</h3>
-                        <p>Un rouge franc pour donner du relief au sourire.</p>
-                        <strong>450 MRU</strong>
-                        <label><input type="checkbox" id="buy-lipstick" aria-label="Ajouter au panier — Rouge à lèvres"> Ajouter au panier</label>
-                    </article>
-                    <article id="polish">
-                        <img src="https://cdn.dummyjson.com/product-images/beauty/red-nail-polish/1.webp" alt="Vernis rouge">
-                        <h3>Vernis rouge</h3>
-                        <p>Une touche de rouge sur les ongles pour compléter le look.</p>
-                        <strong>250 MRU</strong>
-                        <label><input type="checkbox" id="buy-polish" aria-label="Ajouter au panier — Vernis rouge"> Ajouter au panier</label>
-                    </article>
-                </div>
-            </section>
+            <div id="collection">
+                <section id="beaute">
+                    <h2>Beauté</h2>
+                    <div class="produits">
+                        <article id="palette">
+                            <img src="https://cdn.dummyjson.com/product-images/beauty/eyeshadow-palette-with-mirror/1.webp" alt="Palette avec miroir">
+                            <h3>Palette avec miroir</h3>
+                            <p>Des fards à combiner pour un regard doux ou intense.</p>
+                            <strong>750 MRU</strong>
+                            <label><input type="checkbox" id="buy-palette" aria-label="Ajouter au panier — Palette avec miroir"> Ajouter au panier</label>
+                        </article>
+                        <article id="lipstick">
+                            <img src="https://cdn.dummyjson.com/product-images/beauty/red-lipstick/1.webp" alt="Rouge à lèvres">
+                            <h3>Rouge à lèvres</h3>
+                            <p>Un rouge franc pour donner du relief au sourire.</p>
+                            <strong>450 MRU</strong>
+                            <label><input type="checkbox" id="buy-lipstick" aria-label="Ajouter au panier — Rouge à lèvres"> Ajouter au panier</label>
+                        </article>
+                        <article id="polish">
+                            <img src="https://cdn.dummyjson.com/product-images/beauty/red-nail-polish/1.webp" alt="Vernis rouge">
+                            <h3>Vernis rouge</h3>
+                            <p>La touche finale pour une manucure assortie.</p>
+                            <strong>250 MRU</strong>
+                            <label><input type="checkbox" id="buy-polish" aria-label="Ajouter au panier — Vernis rouge"> Ajouter au panier</label>
+                        </article>
+                    </div>
+                    <p class="suite"><a href="#panier">Voir mon panier ↓</a></p>
+                </section>
+
+                <section id="parfums">
+                    <h2>Parfums</h2>
+                    <div class="produits">
+                        <article id="ck">
+                            <img src="https://cdn.dummyjson.com/product-images/fragrances/calvin-klein-ck-one/1.webp" alt="CK One">
+                            <h3>CK One</h3>
+                            <p>Une eau fraîche aux notes d’agrumes pour la journée.</p>
+                            <strong>1800 MRU</strong>
+                            <label><input type="checkbox" id="buy-ck" aria-label="Ajouter au panier — CK One"> Ajouter au panier</label>
+                        </article>
+                        <article id="coco">
+                            <img src="https://cdn.dummyjson.com/product-images/fragrances/chanel-coco-noir-eau-de/1.webp" alt="Coco Noir">
+                            <h3>Coco Noir</h3>
+                            <p>Un parfum boisé et ambré pour les soirées.</p>
+                            <strong>3200 MRU</strong>
+                            <label><input type="checkbox" id="buy-coco" aria-label="Ajouter au panier — Coco Noir"> Ajouter au panier</label>
+                        </article>
+                        <article id="bloom">
+                            <img src="https://cdn.dummyjson.com/product-images/fragrances/gucci-bloom-eau-de/1.webp" alt="Gucci Bloom">
+                            <h3>Gucci Bloom</h3>
+                            <p>Un bouquet de fleurs blanches aux accents de jasmin.</p>
+                            <strong>2600 MRU</strong>
+                            <label><input type="checkbox" id="buy-bloom" aria-label="Ajouter au panier — Gucci Bloom"> Ajouter au panier</label>
+                        </article>
+                    </div>
+                    <p class="suite"><a href="#panier">Voir mon panier ↓</a></p>
+                </section>
+
+                <section id="maison">
+                    <h2>Maison</h2>
+                    <div class="produits">
+                        <article id="canape">
+                            <img src="https://cdn.dummyjson.com/product-images/furniture/annibale-colombo-sofa/1.webp" alt="Canapé Colombo">
+                            <h3>Canapé Colombo</h3>
+                            <p>Une assise généreuse pour réunir la famille au salon.</p>
+                            <strong>16500 MRU</strong>
+                            <label><input type="checkbox" id="buy-canape" aria-label="Ajouter au panier — Canapé Colombo"> Ajouter au panier</label>
+                        </article>
+                        <article id="chevet">
+                            <img src="https://cdn.dummyjson.com/product-images/furniture/bedside-table-african-cherry/1.webp" alt="Table de chevet">
+                            <h3>Table de chevet</h3>
+                            <p>Gardez votre livre et vos lunettes à portée de main.</p>
+                            <strong>2400 MRU</strong>
+                            <label><input type="checkbox" id="buy-chevet" aria-label="Ajouter au panier — Table de chevet"> Ajouter au panier</label>
+                        </article>
+                        <article id="chaise">
+                            <img src="https://cdn.dummyjson.com/product-images/furniture/knoll-saarinen-executive-conference-chair/1.webp" alt="Chaise de bureau">
+                            <h3>Chaise de bureau</h3>
+                            <p>Un dossier arrondi pour votre coin de travail.</p>
+                            <strong>3800 MRU</strong>
+                            <label><input type="checkbox" id="buy-chaise" aria-label="Ajouter au panier — Chaise de bureau"> Ajouter au panier</label>
+                        </article>
+                    </div>
+                    <p class="suite"><a href="#panier">Voir mon panier ↓</a></p>
+                </section>
+
+                <section id="telephones">
+                    <h2>Téléphones</h2>
+                    <div class="produits">
+                        <article id="iphone">
+                            <img src="https://cdn.dummyjson.com/product-images/smartphones/iphone-13-pro/1.webp" alt="iPhone 13 Pro">
+                            <h3>iPhone 13 Pro</h3>
+                            <p>Trois objectifs pour varier vos prises de vue.</p>
+                            <strong>22000 MRU</strong>
+                            <label><input type="checkbox" id="buy-iphone" aria-label="Ajouter au panier — iPhone 13 Pro"> Ajouter au panier</label>
+                        </article>
+                        <article id="samsung">
+                            <img src="https://cdn.dummyjson.com/product-images/smartphones/samsung-galaxy-s8/1.webp" alt="Samsung Galaxy S8">
+                            <h3>Samsung Galaxy S8</h3>
+                            <p>Un écran aux bords incurvés dans un format compact.</p>
+                            <strong>5600 MRU</strong>
+                            <label><input type="checkbox" id="buy-samsung" aria-label="Ajouter au panier — Samsung Galaxy S8"> Ajouter au panier</label>
+                        </article>
+                        <article id="oppo">
+                            <img src="https://cdn.dummyjson.com/product-images/smartphones/oppo-a57/1.webp" alt="Oppo A57">
+                            <h3>Oppo A57</h3>
+                            <p>Un grand écran pour lire vos messages et suivre vos cours.</p>
+                            <strong>4800 MRU</strong>
+                            <label><input type="checkbox" id="buy-oppo" aria-label="Ajouter au panier — Oppo A57"> Ajouter au panier</label>
+                        </article>
+                    </div>
+                    <p class="suite"><a href="#panier">Voir mon panier ↓</a></p>
+                </section>
+
+                <section id="fruits">
+                    <h2>Fruits frais</h2>
+                    <div class="produits">
+                        <article id="pomme">
+                            <img src="https://cdn.dummyjson.com/product-images/groceries/apple/1.webp" alt="Pomme">
+                            <h3>Pomme</h3>
+                            <p>À croquer au goûter ou à découper en salade.</p>
+                            <strong>20 MRU</strong>
+                            <label><input type="checkbox" id="buy-pomme" aria-label="Ajouter au panier — Pomme"> Ajouter au panier</label>
+                        </article>
+                        <article id="kiwi">
+                            <img src="https://cdn.dummyjson.com/product-images/groceries/kiwi/1.webp" alt="Kiwi">
+                            <h3>Kiwi</h3>
+                            <p>Une note acidulée à ajouter au petit-déjeuner.</p>
+                            <strong>35 MRU</strong>
+                            <label><input type="checkbox" id="buy-kiwi" aria-label="Ajouter au panier — Kiwi"> Ajouter au panier</label>
+                        </article>
+                        <article id="fraise">
+                            <img src="https://cdn.dummyjson.com/product-images/groceries/strawberry/1.webp" alt="Fraises">
+                            <h3>Fraises</h3>
+                            <p>Une barquette à partager ou à mixer en jus.</p>
+                            <strong>120 MRU</strong>
+                            <label><input type="checkbox" id="buy-fraise" aria-label="Ajouter au panier — Fraises"> Ajouter au panier</label>
+                        </article>
+                    </div>
+                    <p class="suite"><a href="#panier">Voir mon panier ↓</a></p>
+                </section>
+            </div>
         </div>
 
         <section id="panier" aria-live="polite">
             <h2>Mon panier</h2>
-            <p>Cochez un article pour l’ajouter, décochez-le pour le retirer.</p>
-            <p class="row palette">Palette avec miroir · 750 MRU</p>
-            <p class="row lipstick">Rouge à lèvres · 450 MRU</p>
-            <p class="row polish">Vernis rouge · 250 MRU</p>
-            <!-- Un total par combinaison de produits -->
-            <strong class="total" id="sum0">Total : 0 MRU</strong>
-            <strong class="total" id="sum1">Total : 750 MRU</strong>
-            <strong class="total" id="sum2">Total : 450 MRU</strong>
-            <strong class="total" id="sum3">Total : 1200 MRU</strong>
-            <strong class="total" id="sum4">Total : 250 MRU</strong>
-            <strong class="total" id="sum5">Total : 1000 MRU</strong>
-            <strong class="total" id="sum6">Total : 700 MRU</strong>
-            <strong class="total" id="sum7">Total : 1450 MRU</strong>
+            <p>Cochez un article pour l’ajouter. Cliquez sur son nom pour revenir à sa fiche et le décocher.</p>
+            <p class="row palette"><a href="#palette">Palette avec miroir</a> · 750 MRU</p>
+            <p class="row lipstick"><a href="#lipstick">Rouge à lèvres</a> · 450 MRU</p>
+            <p class="row polish"><a href="#polish">Vernis rouge</a> · 250 MRU</p>
+            <p class="row ck"><a href="#ck">CK One</a> · 1800 MRU</p>
+            <p class="row coco"><a href="#coco">Coco Noir</a> · 3200 MRU</p>
+            <p class="row bloom"><a href="#bloom">Gucci Bloom</a> · 2600 MRU</p>
+            <p class="row canape"><a href="#canape">Canapé Colombo</a> · 16500 MRU</p>
+            <p class="row chevet"><a href="#chevet">Table de chevet</a> · 2400 MRU</p>
+            <p class="row chaise"><a href="#chaise">Chaise de bureau</a> · 3800 MRU</p>
+            <p class="row iphone"><a href="#iphone">iPhone 13 Pro</a> · 22000 MRU</p>
+            <p class="row samsung"><a href="#samsung">Samsung Galaxy S8</a> · 5600 MRU</p>
+            <p class="row oppo"><a href="#oppo">Oppo A57</a> · 4800 MRU</p>
+            <p class="row pomme"><a href="#pomme">Pomme</a> · 20 MRU</p>
+            <p class="row kiwi"><a href="#kiwi">Kiwi</a> · 35 MRU</p>
+            <p class="row fraise"><a href="#fraise">Fraises</a> · 120 MRU</p>
+            <strong class="total">Total : </strong>
             <button type="reset">Vider le panier</button>
             <a href="#collection">Continuer mes achats</a>
         </section>
@@ -103,10 +224,29 @@
     </section>
 </main>
 
-<footer>
-    <a href="#accueil">Retour en haut ↑</a>
-    <p>© 2026 Boutigy · Boutique pédagogique · Aucune commande réelle</p>
-    <small>Produits et photos de <a href="https://dummyjson.com/docs/products">DummyJSON</a> · Prix fictifs en ouguiyas (MRU)</small>
+<footer id="apropos">
+    <div class="colonnes">
+        <section>
+            <h2>Boutigy</h2>
+            <p>Notre centre commercial virtuel à Nouakchott réunit cinq rayons, de la beauté aux fruits frais.</p>
+            <p>Composez un panier avec des articles de plusieurs rayons et comparez les prix en ouguiyas mauritaniennes (MRU).</p>
+        </section>
+        <nav aria-label="Rayons en bas de page">
+            <h3>Explorer les rayons</h3>
+            <a href="#beaute">Beauté</a>
+            <a href="#parfums">Parfums</a>
+            <a href="#maison">Maison</a>
+            <a href="#telephones">Téléphones</a>
+            <a href="#fruits">Fruits frais</a>
+        </nav>
+        <section>
+            <h3>Mes achats</h3>
+            <p>Un exemplaire par article. Vous pouvez vider votre panier à tout moment.</p>
+            <a class="bouton" href="#panier">Mon panier</a>
+            <a class="bouton" href="#accueil">Retour en haut ↑</a>
+        </section>
+    </div>
+    <small>© 2026 Boutigy · Projet pédagogique · Prix fictifs, aucune commande réelle · Photos et produits de <a href="https://dummyjson.com/docs/products">DummyJSON</a></small>
 </footer>
 </body>
 </html>
