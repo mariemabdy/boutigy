@@ -1,65 +1,112 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="fr">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Boutigy | Beauty shop</title>
+    <title>Boutigy | Maquillage à Nouakchott</title>
     <link rel="stylesheet" href="style.css">
 </head>
-<body>
+<body id="accueil">
 <header>
     <strong>Boutigy</strong>
-    <nav>
-        <a href="#palette">Eyes</a>
-        <a href="#lipstick">Lips</a>
-        <a href="#polish">Nails</a>
-        <a href="#cart">My cart</a>
+    <nav aria-label="Navigation principale">
+        <a href="#accueil">Accueil</a>
+        <a href="#collection">Collection</a>
+        <a href="#conseils">Conseils</a>
+        <a class="bouton" href="#panier">Mon panier</a>
     </nav>
 </header>
-<main>
-    <h1>Everyday beauty</h1>
-    <form>
-        <section aria-label="Shop products">
-            <article id="palette">
-                <img src="https://cdn.dummyjson.com/product-images/beauty/eyeshadow-palette-with-mirror/1.webp" alt="Eyeshadow Palette with Mirror">
-                <h2>Eyeshadow Palette with Mirror</h2>
-                <p>$19.99</p>
-                <label><input type="checkbox" id="buy-palette" aria-label="Add Eyeshadow Palette with Mirror to cart"> Add to cart</label>
-            </article>
-            <article id="lipstick">
-                <img src="https://cdn.dummyjson.com/product-images/beauty/red-lipstick/1.webp" alt="Red Lipstick">
-                <h2>Red Lipstick</h2>
-                <p>$12.99</p>
-                <label><input type="checkbox" id="buy-lipstick" aria-label="Add Red Lipstick to cart"> Add to cart</label>
-            </article>
-            <article id="polish">
-                <img src="https://cdn.dummyjson.com/product-images/beauty/red-nail-polish/1.webp" alt="Red Nail Polish">
-                <h2>Red Nail Polish</h2>
-                <p>$8.99</p>
-                <label><input type="checkbox" id="buy-polish" aria-label="Add Red Nail Polish to cart"> Add to cart</label>
-            </article>
-        </section>
 
-        <section id="cart" aria-live="polite">
-            <h2>My cart</h2>
-            <p>Uncheck an item to remove it.</p>
-            <p class="row palette">Eyeshadow Palette with Mirror · $19.99</p>
-            <p class="row lipstick">Red Lipstick · $12.99</p>
-            <p class="row polish">Red Nail Polish · $8.99</p>
-            <!-- One total for each possible selection -->
-            <strong class="total" id="sum0">Total $0.00</strong>
-            <strong class="total" id="sum1">Total $19.99</strong>
-            <strong class="total" id="sum2">Total $12.99</strong>
-            <strong class="total" id="sum3">Total $32.98</strong>
-            <strong class="total" id="sum4">Total $8.99</strong>
-            <strong class="total" id="sum5">Total $28.98</strong>
-            <strong class="total" id="sum6">Total $21.98</strong>
-            <strong class="total" id="sum7">Total $41.97</strong>
-            <button type="reset">Clear cart</button>
-            <a href="#palette">Back to products</a>
+<main>
+    <section class="intro">
+        <small>NOUAKCHOTT · COLLECTION BEAUTÉ</small>
+        <h1>Une touche de rouge</h1>
+        <p>Sur les lèvres, sur les ongles ou les deux ? Composez votre duo.</p>
+        <a href="#lipstick">Découvrir le rouge à lèvres →</a>
+    </section>
+
+    <form>
+        <div class="catalogue">
+            <aside>
+                <h2>Catégories</h2>
+                <ul>
+                    <li><a href="#palette">Yeux</a></li>
+                    <li><a href="#lipstick">Lèvres</a></li>
+                    <li><a href="#polish">Ongles</a></li>
+                </ul>
+                <h3>Le duo rouge</h3>
+                <p>Rouge à lèvres et vernis assorti</p>
+                <strong>700 MRU</strong>
+            </aside>
+
+            <section id="collection">
+                <h2>Notre sélection</h2>
+                <div class="produits">
+                    <article id="palette">
+                        <img src="https://cdn.dummyjson.com/product-images/beauty/eyeshadow-palette-with-mirror/1.webp" alt="Palette avec miroir">
+                        <h3>Palette avec miroir</h3>
+                        <p>Des fards à combiner pour un regard doux ou intense.</p>
+                        <strong>750 MRU</strong>
+                        <label><input type="checkbox" id="buy-palette" aria-label="Ajouter au panier — Palette avec miroir"> Ajouter au panier</label>
+                    </article>
+                    <article id="lipstick">
+                        <img src="https://cdn.dummyjson.com/product-images/beauty/red-lipstick/1.webp" alt="Rouge à lèvres">
+                        <h3>Rouge à lèvres</h3>
+                        <p>Un rouge franc pour donner du relief au sourire.</p>
+                        <strong>450 MRU</strong>
+                        <label><input type="checkbox" id="buy-lipstick" aria-label="Ajouter au panier — Rouge à lèvres"> Ajouter au panier</label>
+                    </article>
+                    <article id="polish">
+                        <img src="https://cdn.dummyjson.com/product-images/beauty/red-nail-polish/1.webp" alt="Vernis rouge">
+                        <h3>Vernis rouge</h3>
+                        <p>Une touche de rouge sur les ongles pour compléter le look.</p>
+                        <strong>250 MRU</strong>
+                        <label><input type="checkbox" id="buy-polish" aria-label="Ajouter au panier — Vernis rouge"> Ajouter au panier</label>
+                    </article>
+                </div>
+            </section>
+        </div>
+
+        <section id="panier" aria-live="polite">
+            <h2>Mon panier</h2>
+            <p>Cochez un article pour l’ajouter, décochez-le pour le retirer.</p>
+            <p class="row palette">Palette avec miroir · 750 MRU</p>
+            <p class="row lipstick">Rouge à lèvres · 450 MRU</p>
+            <p class="row polish">Vernis rouge · 250 MRU</p>
+            <!-- Un total par combinaison de produits -->
+            <strong class="total" id="sum0">Total : 0 MRU</strong>
+            <strong class="total" id="sum1">Total : 750 MRU</strong>
+            <strong class="total" id="sum2">Total : 450 MRU</strong>
+            <strong class="total" id="sum3">Total : 1200 MRU</strong>
+            <strong class="total" id="sum4">Total : 250 MRU</strong>
+            <strong class="total" id="sum5">Total : 1000 MRU</strong>
+            <strong class="total" id="sum6">Total : 700 MRU</strong>
+            <strong class="total" id="sum7">Total : 1450 MRU</strong>
+            <button type="reset">Vider le panier</button>
+            <a href="#collection">Continuer mes achats</a>
         </section>
     </form>
+
+    <section id="conseils">
+        <h2>Quel maquillage choisir ?</h2>
+        <table>
+            <caption>Trois idées selon votre budget</caption>
+            <thead>
+                <tr><th>Style</th><th>Produits</th><th>Budget</th></tr>
+            </thead>
+            <tbody>
+                <tr><th>Discret</th><td>Vernis seul</td><td>250 MRU</td></tr>
+                <tr><th>Assorti</th><td>Rouge à lèvres et vernis</td><td>700 MRU</td></tr>
+                <tr><th>Soirée</th><td>Palette et rouge à lèvres</td><td>1200 MRU</td></tr>
+            </tbody>
+        </table>
+    </section>
 </main>
-<footer>Practice shop · Prices in USD · Products from <a href="https://dummyjson.com/docs/products">DummyJSON</a></footer>
+
+<footer>
+    <a href="#accueil">Retour en haut ↑</a>
+    <p>© 2026 Boutigy · Boutique pédagogique · Aucune commande réelle</p>
+    <small>Produits et photos de <a href="https://dummyjson.com/docs/products">DummyJSON</a> · Prix fictifs en ouguiyas (MRU)</small>
+</footer>
 </body>
 </html>
