@@ -31,6 +31,6 @@ Dans la feuille de style, `display: flex` place les éléments côte à côte. A
 3. Décochez le vernis. Il reste 450 MRU.
 4. Cliquez sur « Vider le panier ». Le total revient à 0 MRU.
 
-Chaque article peut être sélectionné une seule fois. Les sélecteurs CSS `:has()` et `:checked` affichent les lignes choisies. Chaque ligne visible ajoute son prix au compteur `montant` avec `counter-increment`. La règle `.total::after` affiche la somme en MRU. Si vous modifiez un prix, adaptez la fiche, la ligne du panier, le compteur et les exemples concernés. Aucune commande réelle ne sera envoyée.
+Chaque article peut être sélectionné une seule fois. Les sélecteurs CSS `:has()` et `:checked` affichent les lignes choisies. Le CSS additionne les prix sélectionnés et sépare les milliers par une virgule (750 MRU, 1,000 MRU, 22,000 MRU). Si vous modifiez un prix, adaptez la fiche, la ligne du panier, la variable CSS du prix et les exemples concernés. Aucune commande réelle ne sera envoyée.
 
 > Les fiches sont adaptées de [DummyJSON](https://dummyjson.com/docs/products). Les textes sont intégrés au HTML et les photos sont chargées à distance. Les prix en ouguiyas mauritaniennes (MRU) sont fictifs.

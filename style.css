@@ -63,26 +63,82 @@ th, td { padding: 8px; border: 1px solid #e7d6d1; }
 thead { background: #641933; color: white; }
 footer { border-top: 1px solid #e7d6d1; font-size: 14px; }
 
-/* Chaque ligne visible ajoute son prix au compteur du panier. */
-#panier { counter-reset: montant; }
+/* Chaque case cochée active son prix et sa ligne dans le panier. */
 .row { display: none; }
-form:has(#buy-palette:checked) .palette { display: block; counter-increment: montant 750; }
-form:has(#buy-lipstick:checked) .lipstick { display: block; counter-increment: montant 450; }
-form:has(#buy-polish:checked) .polish { display: block; counter-increment: montant 250; }
-form:has(#buy-ck:checked) .ck { display: block; counter-increment: montant 1800; }
-form:has(#buy-coco:checked) .coco { display: block; counter-increment: montant 3200; }
-form:has(#buy-bloom:checked) .bloom { display: block; counter-increment: montant 2600; }
-form:has(#buy-canape:checked) .canape { display: block; counter-increment: montant 16500; }
-form:has(#buy-chevet:checked) .chevet { display: block; counter-increment: montant 2400; }
-form:has(#buy-chaise:checked) .chaise { display: block; counter-increment: montant 3800; }
-form:has(#buy-iphone:checked) .iphone { display: block; counter-increment: montant 22000; }
-form:has(#buy-samsung:checked) .samsung { display: block; counter-increment: montant 5600; }
-form:has(#buy-oppo:checked) .oppo { display: block; counter-increment: montant 4800; }
-form:has(#buy-pomme:checked) .pomme { display: block; counter-increment: montant 20; }
-form:has(#buy-kiwi:checked) .kiwi { display: block; counter-increment: montant 35; }
-form:has(#buy-fraise:checked) .fraise { display: block; counter-increment: montant 120; }
-.total { display: block; margin: 18px; font-size: 22px; }
-.total::after { content: counter(montant) " MRU"; }
+form:has(#buy-palette:checked) { --palette: 750; }
+form:has(#buy-palette:checked) .palette { display: block; }
+form:has(#buy-lipstick:checked) { --lipstick: 450; }
+form:has(#buy-lipstick:checked) .lipstick { display: block; }
+form:has(#buy-polish:checked) { --polish: 250; }
+form:has(#buy-polish:checked) .polish { display: block; }
+form:has(#buy-ck:checked) { --ck: 1800; }
+form:has(#buy-ck:checked) .ck { display: block; }
+form:has(#buy-coco:checked) { --coco: 3200; }
+form:has(#buy-coco:checked) .coco { display: block; }
+form:has(#buy-bloom:checked) { --bloom: 2600; }
+form:has(#buy-bloom:checked) .bloom { display: block; }
+form:has(#buy-canape:checked) { --canape: 16500; }
+form:has(#buy-canape:checked) .canape { display: block; }
+form:has(#buy-chevet:checked) { --chevet: 2400; }
+form:has(#buy-chevet:checked) .chevet { display: block; }
+form:has(#buy-chaise:checked) { --chaise: 3800; }
+form:has(#buy-chaise:checked) .chaise { display: block; }
+form:has(#buy-iphone:checked) { --iphone: 22000; }
+form:has(#buy-iphone:checked) .iphone { display: block; }
+form:has(#buy-samsung:checked) { --samsung: 5600; }
+form:has(#buy-samsung:checked) .samsung { display: block; }
+form:has(#buy-oppo:checked) { --oppo: 4800; }
+form:has(#buy-oppo:checked) .oppo { display: block; }
+form:has(#buy-pomme:checked) { --pomme: 20; }
+form:has(#buy-pomme:checked) .pomme { display: block; }
+form:has(#buy-kiwi:checked) { --kiwi: 35; }
+form:has(#buy-kiwi:checked) .kiwi { display: block; }
+form:has(#buy-fraise:checked) { --fraise: 120; }
+form:has(#buy-fraise:checked) .fraise { display: block; }
+
+/* Masquer la partie inutilisée et conserver les zéros de 1,005. */
+@counter-style vide {
+    system: cyclic;
+    symbols: "";
+}
+@counter-style entier {
+    system: extends decimal;
+    range: 0 999;
+    fallback: vide;
+}
+@counter-style milliers {
+    system: extends decimal;
+    range: -infinite -1;
+    negative: "" ",";
+    fallback: vide;
+}
+@counter-style trois-chiffres {
+    system: extends decimal;
+    pad: 3 "0";
+    range: 0 999;
+    fallback: vide;
+}
+.total {
+    display: block;
+    margin: 18px;
+    font-size: 22px;
+    --somme: calc(
+        var(--palette, 0) + var(--lipstick, 0) + var(--polish, 0) +
+        var(--ck, 0) + var(--coco, 0) + var(--bloom, 0) +
+        var(--canape, 0) + var(--chevet, 0) + var(--chaise, 0) +
+        var(--iphone, 0) + var(--samsung, 0) + var(--oppo, 0) +
+        var(--pomme, 0) + var(--kiwi, 0) + var(--fraise, 0)
+    );
+    /* Sous 1 000, afficher le prix seul. Sinon, séparer les milliers du reste. */
+    --groupes: round(down, var(--somme) / 1000, 1);
+    counter-reset:
+        simple var(--somme)
+        groupes calc(-1 * var(--groupes))
+        reste min(var(--somme) - 1000, mod(var(--somme), 1000));
+}
+.total::after {
+    content: counter(simple, entier) counter(groupes, milliers) counter(reste, trois-chiffres) " MRU";
+}
 
 /* Navigation et survol */
 aside { align-self: flex-start; }
